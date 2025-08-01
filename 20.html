@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Conference</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #ffffff;
+      --text-color: #111111;
+      --accent-color: #007bff;
+      --card-bg: #f3f3f3;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: #121212;
+        --text-color: #eeeeee;
+        --card-bg: #1f1f1f;
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: var(--bg-color);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+      z-index: 999;
+    }
+
+    header nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--text-color);
+      font-weight: 500;
+    }
+
+    .hero {
+      height: 100vh;
+      background: url('https://source.unsplash.com/1600x900/?conference') center center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 0 1rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 1rem 0 2rem;
+    }
+
+    .cta-button {
+      padding: 1em 2em;
+      background-color: var(--accent-color);
+      color: white;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #0056b3;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+    }
+
+    table th, table td {
+      padding: 1rem;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+
+    .speakers {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .speaker-card {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 8px;
+      flex: 1 1 250px;
+      text-align: center;
+    }
+
+    .speaker-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 2rem auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    form input, form textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      background: var(--card-bg);
+      color: var(--text-color);
+    }
+
+    form button {
+      align-self: flex-start;
+      background: var(--accent-color);
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    form button:hover {
+      background: #0056b3;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .speakers {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      header nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">ConfNext</div>
+    <nav>
+      <a href="#schedule">Schedule</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#register">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to ConfNext 2025</h1>
+    <p>Join industry leaders and innovators for a day of inspiration</p>
+    <button class="cta-button">Register Now</button>
+  </section>
+
+  <section id="schedule">
+    <h2>Schedule</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Topic</th>
+          <th>Speaker</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>09:00 AM</td>
+          <td>Opening Keynote</td>
+          <td>Jane Doe</td>
+        </tr>
+        <tr>
+          <td>10:30 AM</td>
+          <td>Future of Web</td>
+          <td>John Smith</td>
+        </tr>
+        <tr>
+          <td>01:00 PM</td>
+          <td>AI in Design</td>
+          <td>Alex Ray</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="speakers">
+    <h2>Meet the Speakers</h2>
+    <div class="speakers">
+      <div class="speaker-card">
+        <img src="" alt="Jane" />
+        <h3>Jane Doe</h3>
+        <p>CTO, TechCorp</p>
+      </div>
+      <div class="speaker-card">
+        <img src="" alt="John " />
+        <h3>John Smith</h3>
+        <p>Lead Dev, WebWorks</p>
+      </div>
+      <div class="speaker-card">
+        <img src="" alt="Alex " />
+        <h3>Alex Ray</h3>
+        <p>AI Designer, Visionary</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="register">
+    <h2>Register Now</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+</body>
+</html>
